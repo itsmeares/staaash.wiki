@@ -30,7 +30,7 @@ A Staaash instance has four main parts:
 
 Logical folders live in the database. Physical file bytes live on the storage volume.
 
-## Start here
+## Start here (These pages are currently being built)
 
 - [[Installation]]
 - [[Configuration]]
