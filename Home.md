@@ -51,10 +51,6 @@ Back up the file folder and the database folder together. A backup with only one
 - Report a bug in the [issue tracker](https://github.com/itsmeares/staaash/issues).
 - Report a security problem privately. Read the [security policy](https://github.com/itsmeares/staaash/blob/main/.github/SECURITY.md).
 
-## Thanks
-
-Staaash was inspired by Immich, and by the care its maintainers and community put into self-hosted software. Staaash is an independent project, but it exists partly because Immich made this kind of work feel possible.
-
 ## Code
 
 The project lives at https://github.com/itsmeares/staaash.
