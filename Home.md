@@ -1,88 +1,60 @@
 # Staaash
 
-Staaash is an open-source, self-hosted file drive for people and groups who want to keep their files on storage they control.
+Staaash is a free, open-source drive you run on your own computer. You keep your files on a disk you control. You can upload, browse, search, share and restore files from a web page or the desktop app.
 
-It is built for ordinary file work — uploading, browsing, searching, sharing, favoriting, recovering from trash, and understanding whether the instance is healthy.
+> Staaash is in release candidate testing. Keep a separate backup of anything you cannot lose.
 
-> Staaash is currently beta software. Do not keep important files in Staaash unless you also have a separate backup.
+## Who it is for
 
-## What Staaash is for
+- people who host things at home
+- families and households
+- small groups of friends who trust each other
+- anyone who wants a private alternative to a big cloud service
 
-Staaash is designed for:
+Staaash is a drive for one person or a small group. It is not a team collaboration suite.
 
-- solo self-hosters
-- households and families
-- small trusted friend groups
-- privacy-minded users who want a practical alternative to commercial cloud storage
+## How it works
 
-The goal is not to become a huge collaboration platform. The goal is to make the core trust loop dependable:
+One Staaash install has four parts:
 
-install → upload → organize → share → back up → restore → upgrade → understand health
+- **Web app.** The pages you click on. It also holds sharing, settings and the admin area.
+- **Worker.** A helper that works in the background. It makes previews, cleans up and checks files.
+- **PostgreSQL.** The database. It remembers names, folders, people and share links.
+- **Storage volume.** A folder on your disk that holds the real bytes of your files.
 
-## System shape
+## Start here
 
-A Staaash instance has four main parts:
+1. [[Installation]]: set Staaash up with Docker.
+2. [[Configuration]]: change the settings in the `.env` file.
+3. [[Backup and Restore]]: protect your files, and practice getting them back.
+4. [[Updating]]: move to a newer version safely.
+5. [[Troubleshooting]]: fix common problems.
 
-- **Web app** — the signed-in file workspace, sharing, settings, and admin surface
-- **Worker** — background jobs, cleanup, reconciliation, and media-related work
-- **PostgreSQL** — metadata, users, sessions, files, folders, shares, jobs, and settings
-- **File storage volume** — original uploaded file bytes on local disk
+## Using Staaash
 
-Logical folders live in the database. Physical file bytes live on the storage volume.
+- [[Sharing Files]]: send a link to a file or folder, and turn it off later.
+- [[Desktop App]]: keep a folder on your computer in sync with your drive.
+- [[Reverse Proxy]]: reach Staaash at a name like `drive.example.com` with HTTPS.
 
-## Start here (These pages are currently being built)
+## Running it for other people
 
-- [[Installation]]
-- [[Configuration]]
-- [[Backup and Restore]]
-- [[Updating]]
-- [[Admin Guide]]
-- [[User Management]]
-- [[Troubleshooting]]
+- [[Admin Guide]]: the Overview, Users, Storage, Jobs and Settings screens.
+- [[User Management]]: invite people, set storage limits and reset passwords.
 
-## Important operating notes
+## Back up two things
 
-Back up both the file library and the database. A backup that only includes one of them is incomplete.
+Back up the file folder and the database folder together. A backup with only one of them is not complete. With the default setup these folders are `library` (files) and `postgres` (database). Read [[Backup and Restore]] before you rely on Staaash.
 
-By default, Docker Compose uses:
+## Need help
 
-- `library` for uploaded files
-- `postgres` for database data
+- Ask a question or share an idea in [GitHub Discussions](https://github.com/itsmeares/staaash/discussions).
+- Report a bug in the [issue tracker](https://github.com/itsmeares/staaash/issues).
+- Report a security problem privately. Read the [security policy](https://github.com/itsmeares/staaash/blob/main/.github/SECURITY.md).
 
-If you changed the storage paths in `.env`, back up those custom paths instead.
+## Thanks
 
-## Project status
+Staaash was inspired by Immich, and by the care its maintainers and community put into self-hosted software. Staaash is an independent project, but it exists partly because Immich made this kind of work feel possible.
 
-Staaash is beta software moving toward a release-candidate shape. Expect the product to be usable, but treat upgrades and backups seriously.
+## Code
 
-The current focus is reliability around:
-
-- file upload, download, move, rename, trash, restore, and delete
-- sharing files and folders
-- admin health visibility
-- worker jobs
-- backup and restore confidence
-- upgrade safety
-- clear user management
-
-## Non-goals for now
-
-Staaash is being built slowly, these features are not in the current direction **HOWEVER they can still get into direction in the future**. The current direction does not include:
-
-- desktop sync clients
-- native mobile apps
-- S3-compatible storage backends
-- complex team collaboration permissions
-- a microservice split
-
-## Acknowledgements
-
-Staaash was inspired in part by Immich and by the care its maintainers and community put into self-hosted software.
-
-Staaash is an independent project, but it exists partly because **Immich made this kind of work feel possible**.
-
-## Repository
-
-Main project repository:
-
-https://github.com/itsmeares/staaash
+The project lives at https://github.com/itsmeares/staaash.
