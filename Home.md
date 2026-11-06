@@ -4,8 +4,6 @@ Staaash is a drive that lives on your own computer. You put files in, and you ge
 
 It is free and open source.
 
-> Staaash is in release candidate testing. It works, but keep a separate backup of anything you cannot lose.
-
 ## What you can do
 
 - Upload files and folders, and download them again.
