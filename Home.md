@@ -1,56 +1,64 @@
 # Staaash
 
-Staaash is a free, open-source drive you run on your own computer. You keep your files on a disk you control. You can upload, browse, search, share and restore files from a web page or the desktop app.
+Staaash is a drive that lives on your own computer. You put files in, and you get them back from any browser or from the desktop app. Nobody else holds your files.
 
-> Staaash is in release candidate testing. Keep a separate backup of anything you cannot lose.
+It is free and open source.
 
-## Who it is for
+> Staaash is in release candidate testing. It works, but keep a separate backup of anything you cannot lose.
 
-- people who host things at home
-- families and households
-- small groups of friends who trust each other
-- anyone who wants a private alternative to a big cloud service
+## What you can do
 
-Staaash is a drive for one person or a small group. It is not a team collaboration suite.
+- Upload files and folders, and download them again.
+- Browse, search, favorite and pin files.
+- See photo and video previews.
+- Send a link to a file or folder. Add a password or an end date, and turn it off whenever you like.
+- Get deleted files back from the trash for 30 days by default.
+- Keep a folder on your computer in sync with your drive.
+- Share one drive with family or friends, each with a private space and an optional storage limit.
 
-## How it works
+## Three promises
 
-One Staaash install has four parts:
+1. **Your files stay safe.** Every change to your storage survives a crash or a restart. When Staaash is not sure what happened, it keeps every file and stops.
+2. **One box to run.** Docker, a database and a disk. Nothing else to set up.
+3. **Small on purpose.** It is a drive for one person or a small group. It is not a team workspace, and it will not grow into a platform.
 
-- **Web app.** The pages you click on. It also holds sharing, settings and the admin area.
-- **Worker.** A helper that works in the background. It makes previews, cleans up and checks files.
-- **PostgreSQL.** The database. It remembers names, folders, people and share links.
-- **Storage volume.** A folder on your disk that holds the real bytes of your files.
+## What you need
 
-## Start here
+A Linux computer or server with Docker. Staaash runs on Intel/AMD and ARM.
 
-1. [[Installation]]: set Staaash up with Docker.
-2. [[Configuration]]: change the settings in the `.env` file.
-3. [[Backup and Restore]]: protect your files, and practice getting them back.
-4. [[Updating]]: move to a newer version safely.
-5. [[Troubleshooting]]: fix common problems.
+## Where to begin
 
-## Using Staaash
+**New here**
+1. [[Installation]]. Be running in about ten minutes.
+2. [[Backup and Restore]]. Do this on day one.
+3. [[Sharing Files]] and [[Desktop App]]. The two things most people do next.
 
-- [[Sharing Files]]: send a link to a file or folder, and turn it off later.
-- [[Desktop App]]: keep a folder on your computer in sync with your drive.
-- [[Reverse Proxy]]: reach Staaash at a name like `drive.example.com` with HTTPS.
+**Already running it**
+- [[Updating]]
+- [[Configuration]]
+- [[Reverse Proxy]]. Reach your drive from outside the house, with HTTPS.
+- [[Troubleshooting]]
 
-## Running it for other people
+**Running it for other people**
+- [[User Management]]
+- [[Admin Guide]]
 
-- [[Admin Guide]]: the Overview, Users, Storage, Jobs and Settings screens.
-- [[User Management]]: invite people, set storage limits and reset passwords.
+## How it is built
 
-## Back up two things
+Four parts work together. You only need this if something breaks.
 
-Back up the file folder and the database folder together. A backup with only one of them is not complete. With the default setup these folders are `library` (files) and `postgres` (database). Read [[Backup and Restore]] before you rely on Staaash.
+| Part | What it does |
+| --- | --- |
+| Web app | The pages you click on. |
+| Worker | A helper in the background. It makes previews and cleans up. |
+| Database (PostgreSQL) | Remembers names, folders, people and share links. |
+| Storage folder | Holds the real files on your disk. |
 
-## Need help
+The database and the storage folder go together. Always back up both.
 
-- Ask a question or share an idea in [GitHub Discussions](https://github.com/itsmeares/staaash/discussions).
-- Report a bug in the [issue tracker](https://github.com/itsmeares/staaash/issues).
-- Report a security problem privately. Read the [security policy](https://github.com/itsmeares/staaash/blob/main/.github/SECURITY.md).
+## Help and contact
 
-## Code
-
-The project lives at https://github.com/itsmeares/staaash.
+- Questions and ideas: [GitHub Discussions](https://github.com/itsmeares/staaash/discussions)
+- Bugs: [issue tracker](https://github.com/itsmeares/staaash/issues)
+- Security problems, privately: [security policy](https://github.com/itsmeares/staaash/blob/main/.github/SECURITY.md)
+- The code: https://github.com/itsmeares/staaash
