@@ -56,29 +56,12 @@ Keep more than one copy. A good start is one copy on another disk in the same ho
 
 A backup you never tried is only a hope. Practice on a spare computer or a new folder, never over your real install.
 
-1. Make a new empty folder with a `docker-compose.yml` and a `.env` file from your real install.
-2. Do not start anything yet. Run `docker compose ps --status running` and check that it is empty.
-3. Put your backed-up folders where `UPLOAD_LOCATION` and `DB_DATA_LOCATION` point. With the defaults, that is `./library` and `./postgres`.
-4. Start it:
+1. Make a new empty folder. Copy in `docker-compose.yml` and `.env` from your real install. Do not start anything yet.
+2. Put your backed-up `library` and `postgres` folders where `UPLOAD_LOCATION` and `DB_DATA_LOCATION` point.
+3. Start it with `docker compose up -d db staaash worker`, and sign in as the owner.
+4. Open admin **Jobs** and run **Restore check**. It compares the files on disk with what the database remembers.
+5. Open a folder, download an old file, upload a small one, and open a share link if you use them.
 
-   ```console
-   docker compose up -d db staaash worker
-   ```
+If something fails, keep the restored copy as it is and do not use it as your main copy. Ask in [GitHub Discussions](https://github.com/itsmeares/staaash/discussions).
 
-5. Sign in as the owner.
-6. Open the admin **Jobs** screen and run **Restore check**. It compares the files on disk with what the database remembers.
-7. Try the basics:
-   - upload a small file
-   - download an old file
-   - open a folder
-   - search for a file
-   - restore something from trash
-   - open a share link, if you use shares
-
-If something fails, keep the restored copy as it is and do not use it as your main copy. Ask for help in [GitHub Discussions](https://github.com/itsmeares/staaash/discussions).
-
-## When you really restore
-
-Do the same steps on the real computer, with the Staaash services stopped and the two folders replaced from your backup. Then run **Restore check** in **Jobs**.
-
-For the full technical version, see [backup-restore.md](https://github.com/itsmeares/staaash/blob/main/docs/operations/backup-restore.md) in the project.
+To restore for real, do the same on the real computer with Staaash stopped, then run **Restore check**. The full technical version is [backup-restore.md](https://github.com/itsmeares/staaash/blob/main/docs/operations/backup-restore.md).

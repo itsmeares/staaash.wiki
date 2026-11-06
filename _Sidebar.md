@@ -11,6 +11,7 @@
 - [[Troubleshooting]]
 
 **Use it**
+- [[FAQ]]
 - [[Sharing Files]]
 - [[Desktop App]]
 

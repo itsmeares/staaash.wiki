@@ -78,13 +78,7 @@ docker compose up -d
 
 Open `https://drive.example.com`. You should see Staaash with a padlock.
 
-## Rules to keep
-
-- **Use one address.** Do not load the app from `https://drive.example.com` and also post to an IP address or another port.
-- **Keep the Host header.** Staaash checks that the browser's origin matches the host it was called with. Caddy does this correctly. Other proxies need a setting for it.
-- **Pass on HTTPS.** If your proxy handles HTTPS and talks to Staaash over HTTP, it must say the original visit was HTTPS.
-
-If sign-in or uploads fail with an error about origin, one of these rules is broken. See [[Troubleshooting]].
+If sign-in or uploads fail after this, see **Sign-in or uploads fail behind a proxy** in [[Troubleshooting]].
 
 ## Fast uploads at home
 

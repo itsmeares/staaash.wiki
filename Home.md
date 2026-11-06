@@ -36,6 +36,7 @@ A computer or server with Docker. That can be Linux, or Windows with Docker Desk
 - [[Configuration]]
 - [[Reverse Proxy]]. Reach your drive from outside the house, with HTTPS.
 - [[Troubleshooting]]
+- [[FAQ]]
 
 **Running it for other people**
 - [[User Management]]

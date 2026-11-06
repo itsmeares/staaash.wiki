@@ -78,10 +78,6 @@ Moves, renames and deletes are written down before they happen, so a crash canno
 2. Check that `STAAASH_VERSION` in `.env` is the version you meant, and that `docker-compose.yml` is from the same release.
 3. Restore your backup if you cannot fix it. See [[Updating]] and [[Backup and Restore]].
 
-## Monitoring
-
-Staaash answers `/api/health/ready` for tools that watch it. It answers 200 when Staaash can serve files and 503 when it cannot.
-
 ## Asking for help
 
 Ask in [GitHub Discussions](https://github.com/itsmeares/staaash/discussions). For a bug, open an issue with the Bug report form. Include:
