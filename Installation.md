@@ -4,7 +4,7 @@ This page sets up Staaash on one computer with Docker. It takes about ten minute
 
 ## What you need
 
-- A Linux computer or server (Intel/AMD or ARM).
+- A Linux computer or server (Intel/AMD or ARM), or a Windows computer with Docker Desktop.
 - Docker with the Compose plugin. To check, run `docker compose version`. If you see a version number, you are ready.
 - A disk with room for your files.
 

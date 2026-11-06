@@ -22,7 +22,7 @@ It is free and open source.
 
 ## What you need
 
-A Linux computer or server with Docker. Staaash runs on Intel/AMD and ARM.
+A computer or server with Docker. That can be Linux, or Windows with Docker Desktop. Staaash runs on Intel/AMD and ARM.
 
 ## Where to begin
 
