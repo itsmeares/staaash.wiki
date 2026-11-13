@@ -8,7 +8,7 @@ A share link lets someone open a file or folder without an account. You choose h
 2. Open its menu and choose **Share**.
 3. Press **Create link**, then **Copy link**. Send it to the person.
 
-Anyone with the link can open it. Treat the link like a key.
+Anyone with the link can open it, unless you set a password. Treat the link like a key.
 
 ## Choose how it works
 
@@ -16,7 +16,7 @@ In the share window you can set:
 
 - **Expires.** When the link stops working. Pick a preset or choose a date and time. Your owner sets the longest time a link may last.
 - **Password.** Turn it on and type a password. People must type it to open the link.
-- **Allow downloads.** Turn it off for a view-only link. People can look but not download.
+- **Allow downloads.** Turn it off to hide the download buttons. Photos, videos, PDFs and text still open in the browser, so people can save them from there. It is not copy protection.
 
 ## Share a folder
 

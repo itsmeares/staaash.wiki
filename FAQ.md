@@ -2,11 +2,11 @@
 
 ## Does it work on Windows?
 
-Yes, with Docker Desktop. See [[Installation]].
+Yes. Use Docker Desktop and follow [[Installation]], or install the server without Docker. See [[Windows Server]].
 
 ## Is there a phone app?
 
-No. Open Staaash in your phone's browser. The pages fit a small screen. For syncing folders there is a [[Desktop App]] for Windows, macOS and Linux.
+Not yet. It is planned for later. Until then, open Staaash in your phone's browser. The pages fit a small screen. For syncing folders there is a [[Desktop App]] for Windows, macOS and Linux.
 
 ## Where are my files stored?
 
@@ -18,9 +18,12 @@ No. It is a drive. If the disk dies or you delete a file for good, it is gone. B
 
 ## How do I move to another computer?
 
-1. Stop Staaash and back up as in [[Backup and Restore]].
-2. Copy `docker-compose.yml`, `.env`, `library` and `postgres` to the new computer.
-3. Run `docker compose up -d` there, and open the admin **Jobs** screen to run **Restore check**.
+These steps are for Docker. On the Windows server installer, use the backup and restore steps in [[Windows Server]].
+
+1. Make a backup as in [[Backup and Restore]].
+2. Copy `docker-compose.yml`, `.env` and the backed-up `library` and `postgres` folders to the new computer. If you use the HTTPS setup, copy `compose.https.yml` and `Caddyfile` too.
+3. Make `UPLOAD_LOCATION` and `DB_DATA_LOCATION` in `.env` point to where you put the copied folders. If they sit next to `docker-compose.yml`, that is `./library` and `./postgres`.
+4. Run `docker compose up -d` there, and open the admin **Jobs** screen to run **Restore check**.
 
 ## Can other people use my drive?
 
